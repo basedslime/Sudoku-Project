@@ -23,7 +23,7 @@ class SudokuGenerator:
 	None
     '''
     def __init__(self, row_length, removed_cells):
-        pass
+        x = 3 +3
 
     '''
 	Returns a 2D python list of numbers which represents the board
